@@ -1,9 +1,10 @@
-package com.ika.notesm14
+package com.ika.notesm14.ui.on_board.adapter
 
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
+import com.ika.notesm14.data.models.OnBoardModel
 import com.ika.notesm14.databinding.ItemOnBoardBinding
 
 class OnBoardAdapter(private val onBoardList: List<OnBoardModel>, val onStart: () -> Unit) :

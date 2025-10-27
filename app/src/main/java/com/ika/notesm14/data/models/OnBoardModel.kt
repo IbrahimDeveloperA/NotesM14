@@ -1,4 +1,4 @@
-package com.ika.notesm14
+package com.ika.notesm14.data.models
 
 data class OnBoardModel(
     val title: String,

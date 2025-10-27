@@ -2,4 +2,5 @@
     <string name="app_name">NotesM14</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="default_web_client_id">205296579241-272clfk8eqd2j7r9rbuvocdnbdv39rem.apps.googleusercontent.com</string>
 </resources>
